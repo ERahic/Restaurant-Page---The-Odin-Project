@@ -1,0 +1,200 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+html {
+  background-color: rgb(63, 63, 70);
+}
+
+#main-container {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  width: 100%;
+}
+
+header {
+  display: grid;
+  align-items: center;
+  justify-content: space-around;
+  grid-row: 1 /2;
+  grid-column: 1;
+  background-color: rgb(87, 120, 120);
+  height: auto;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+#restaurant-name {
+  display: flex;
+  align-items: center;
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 3rem;
+  gap: 1rem;
+  margin-left: 1rem;
+  flex: 1;
+}
+
+#logo {
+  width: 4rem;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+button {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  width: 8rem;
+  height: 3rem;
+  font-weight: bold;
+  font-size: 2rem;
+  border-radius: 1.2rem;
+  padding: 3rem;
+  border: solid 0.5rem black;
+}
+
+#content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-column: 1;
+  grid-template-rows: 2 / 3;
+}
+
+#home-card,
+#about-card {
+  display: block;
+  background-color: rgb(87, 120, 120);
+  width: 70rem;
+  min-height: 40rem;
+  border: solid 1rem black;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-top: 4rem;
+}
+
+#welcome,
+#dishes,
+#desserts,
+#beverages,
+#about-us {
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 3rem;
+  text-decoration-line: underline;
+  margin-bottom: 0.5rem;
+}
+
+#home-picture-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  float: right;
+  margin-top: 0.5rem;
+  gap: 1rem;
+}
+
+#picture-credit {
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+#address,
+#email,
+#phone {
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 2.5rem;
+  margin-top: 2rem;
+}
+
+#description {
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 2rem;
+  height: 100%;
+}
+
+#sebilj-fountain-sarajevo {
+  float: right;
+  width: 30rem;
+  height: auto;
+  border: solid 1rem black;
+  border-radius: 1rem;
+  margin-left: 0.5rem;
+}
+
+#menu-card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(87, 120, 120);
+  width: 70rem;
+  min-height: 40rem;
+  border: solid 1rem black;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-top: 4rem;
+}
+
+#menu-container {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: repeat(auto, 1fr);
+  width: 100%;
+  height: auto;
+  flex: 1;
+}
+
+#menu-item {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+#menu-description {
+  font-size: 1.5rem;
+}
+
+#menu-price-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.5rem;
+  gap: 1rem;
+}
+
+#menu-picture {
+  width: 30rem;
+  height: auto;
+  border: solid 0.5rem black;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+#about-logo {
+  float: right;
+}
