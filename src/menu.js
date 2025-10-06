@@ -336,7 +336,7 @@ export const menu = function () {
   tufahijaItem.innerHTML = "Tufahija:";
   //description
   const tufahijaDescription = document.createElement("div");
-  tufahijaDescription.id = "menu-item";
+  tufahijaDescription.id = "menu-description";
   tufahijaDescription.innerHTML =
     "Traditional dessert made from pached apples and stuffed with walnuts and sugar before adding whipped cream on top. Best enjoyed during festive holidays and special occasions!";
   //price pic container
@@ -450,7 +450,7 @@ export const menu = function () {
   sirupOdZoveItem.innerHTML = "Sirup od Zove:";
   //description
   const sirupOdZoveDescription = document.createElement("div");
-  sirupOdZoveDescription.id = "menu-item";
+  sirupOdZoveDescription.id = "menu-description";
   sirupOdZoveDescription.innerHTML =
     "This homemade, non-alcoholic beverage is very popular in late spring and early summer when elder plants produce their flowers. The elderflowers are gathered and soaked in a mixture of water, sugar, and citric acid, with the syrup stored in glass bottles and diluted with water before consumption. Very sweet, refreshing, and has a unique taste!";
   //price pic container
